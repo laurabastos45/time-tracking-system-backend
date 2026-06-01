@@ -42,6 +42,7 @@ src
 ├── dto
 ├── exception
 ├── config
+├── enums
 ```
 
 ## Minha Contribuição
@@ -61,9 +62,5 @@ Atuei como desenvolvedora Back-End do projeto, sendo responsável por:
 
 **Ana Laura**
 
-- LinkedIn: (seu LinkedIn)
-- GitHub: (seu GitHub)
+- LinkedIn: www.linkedin.com/in/ana-laura-bastos-a7932b262
 
-## Observação
-
-Este repositório contém exclusivamente a parte Back-End desenvolvida por mim durante o projeto acadêmico realizado em equipe.
